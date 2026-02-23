@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- SEO -->
+  <title>Lumang Opir Hotel & Suites | Luxury Countryside Retreat</title>
+  <meta name="description" content="Lumang Opir Hotel & Suites offers refined stays, intimate weddings, and curated experiences in a peaceful countryside setting." />
+  <meta name="keywords" content="luxury hotel, countryside retreat, weddings venue, boutique suites" />
+  <meta name="author" content="Lumang Ofir Hotel & Suites" />
+
+  <!-- Open Graph (SEO + Social Sharing) -->
+  <meta property="og:title" content="Lumang Opir Hotel & Suites" />
+  <meta property="og:description" content="Refined stays and meaningful gatherings." />
+  <!-- Replace with optimized 1200x630 WebP -->
+  <meta property="og:image" content="images/og-image.webp" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="performance-luxury.css" />
+</head>
+<body>
+
+<!-- =========================
+     HERO SECTION
+     1 STRONG HERO IMAGE
+     NOT LAZY LOADED
+     Optimized AVIF/WebP
+========================= -->
+
+<header class="hero">
+
+  <!-- HERO IMAGE PLACEHOLDER -->
+  <!-- Recommended:
+       - 1600px max width
+       - AVIF (~120KB)
+       - Slight blur + dark overlay
+       - Architectural / exterior portrait crop
+  -->
+  <picture class="hero-media">
+    <source srcset="images/hotel.avif" type="image/avif">
+    <source srcset="images/hero.webp" type="image/webp">
+    <img 
+      src="images/hotel.avif"
+      alt="Exterior view of Encore Hotel at dusk"
+      width="1600"
+      height="900"
+      fetchpriority="high"
+      decoding="async">
+  </picture>
+
+  <div class="hero-overlay"></div>
+
+  <nav class="nav">
+    <div class="brand">Lumang Opir</div>
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn--ghost">Contact</a>
+      <a href="#rooms" class="btn btn--primary">Find a Room</a>
+    </div>
+  </nav>
+
+  <div class="hero-content">
+    <span class="eyebrow">Established 2020</span>
+    <h1>Lumang Opir Hotel & Suites</h1>
+    <p class="lead">
+      A calm retreat designed for rest, celebration, and meaningful moments.
+    </p>
+    <div class="hero-cta">
+      <a href="#rooms" class="btn btn--primary btn--lg">Discover Rooms</a>
+      <a href="#events" class="btn btn--outline btn--lg">View Events</a>
+    </div>
+  </div>
+</header>
+
+<!-- SVG DIVIDER (LIGHTWEIGHT DECORATIVE ELEMENT) -->
+<svg class="divider" viewBox="0 0 1440 100" preserveAspectRatio="none">
+  <path d="M0,40 C300,120 1140,0 1440,60 L1440,100 L0,100 Z"></path>
+</svg>
+
+<main>
+
+<!-- =========================
+     ABOUT SECTION
+     Supporting Portrait Image
+     LAZY LOADED
+========================= -->
+
+<section class="section section--light" id="about">
+  <div class="grid">
+
+    <div>
+      <span class="eyebrow">About the Hotel</span>
+      <h2>Thoughtfully Designed Hospitality</h2>
+      <p>
+        Nestled in the countryside, Lumang Opir blends quiet luxury with modern comfort.
+        Each space is intentionally crafted to feel calm, warm, and personal.
+      </p>
+      <a href="#" class="btn btn--text">Learn more →</a>
+    </div>
+
+    <!-- SUPPORTING PORTRAIT IMAGE PLACEHOLDER -->
+    <!-- Recommended:
+         - 800x1000 portrait
+         - AVIF under 80KB
+         - Soft depth-of-field interior corner
+         - Lazy loaded
+    -->
+    <picture>
+      <source srcset="images/hotelroom.avif" type="image/avif">
+      <source srcset="images/interior.webp" type="image/webp">
+      <img 
+        src="images/hotelroom.avif"
+        alt="Softly lit hotel interior lounge"
+        loading="lazy"
+        width="800"
+        height="1000"
+        decoding="async"
+        class="portrait">
+    </picture>
+
+  </div>
+</section>
+
+<!-- =========================
+     ROOMS SECTION
+     NO HEAVY IMAGES
+     Use Cards Instead
+========================= -->
+
+<section class="section section--muted" id="rooms">
+  <span class="eyebrow">Rooms & Suites</span>
+  <h2>Stay With Intention</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Classic Room</h3>
+      <p>Comfort-forward design with essential amenities.</p>
+      <a href="#" class="btn btn--outline">Book Room</a>
+    </div>
+
+    <div class="card">
+      <h3>Deluxe Room</h3>
+      <p>Expanded space for longer, relaxed stays.</p>
+      <a href="#" class="btn btn--outline">Book Room</a>
+    </div>
+
+    <div class="card">
+      <h3>Signature Suite</h3>
+      <p>Our most refined experience.</p>
+      <a href="#" class="btn btn--outline">Book Suite</a>
+    </div>
+  </div>
+</section>
+
+<!-- SVG DIVIDER -->
+<svg class="divider divider--dark" viewBox="0 0 1440 100" preserveAspectRatio="none">
+  <path d="M0,60 C400,0 1000,120 1440,40 L1440,100 L0,100 Z"></path>
+</svg>
+
+<!-- =========================
+     EVENTS SECTION
+     Supporting Portrait Image
+     LAZY LOADED
+========================= -->
+
+<section class="section section--dark" id="events">
+  <div class="grid">
+
+    <div>
+      <span class="eyebrow">Experiences</span>
+      <h2>Moments Worth Gathering For</h2>
+      <p>
+        From weddings to intimate celebrations, our venue adapts effortlessly
+        to occasions that matter.
+      </p>
+      <a href="#" class="btn btn--primary">Explore Events</a>
+    </div>
+
+    <!-- 3rd SUPPORTING IMAGE PLACEHOLDER -->
+    <!-- Recommended:
+         - 800x1000 portrait
+         - Event ambiance shot
+         - Low detail background (compresses well)
+         - Lazy loaded
+    -->
+    <picture>
+      <source srcset="images/hotelweddingevents.avif" type="image/avif">
+      <source srcset="images/event.webp" type="image/webp">
+      <img 
+        src="images/hotelweddingevents.avif"
+        alt="Elegant indoor wedding reception setting"
+        loading="lazy"
+        width="800"
+        height="1000"
+        decoding="async"
+        class="portrait">
+    </picture>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" id="contact">
+  <p>Lumang Opir Hotel & Suites</p>
+  <p class="small">© 2026 All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
